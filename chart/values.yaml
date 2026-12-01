@@ -135,7 +135,7 @@ kafka:
 postgres:
   bundled:
     enabled: true
-    image: registry.redhat.io/rhel9/postgresql-15@sha256:1d4982f68db30af51a01b46c0bffcadcef26e13a634da5b74bb2fad7dfd8e2dc
+    image: registry.redhat.io/rhel9/postgresql-15@sha256:9637dd2e076014c1987dae86c66efdfa7427b000ebc8e058cde3d2b1d04f970f
     storageSize: 10Gi
     # storageClassName: gp3-csi
     credentials:
